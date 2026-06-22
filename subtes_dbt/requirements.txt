@@ -1,0 +1,6 @@
+# Requiere Python 3.12 (con 3.14 dbt no arranca en Windows).
+# Versiones fijadas a las probadas en la última corrida del pipeline.
+dbt-duckdb==1.10.1
+duckdb==1.5.3
+pandas==3.0.3
+pyarrow==24.0.0

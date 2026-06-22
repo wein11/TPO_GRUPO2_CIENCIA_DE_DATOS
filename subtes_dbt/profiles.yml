@@ -1,0 +1,6 @@
+proyecto_subte:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: project_subte.duckdb

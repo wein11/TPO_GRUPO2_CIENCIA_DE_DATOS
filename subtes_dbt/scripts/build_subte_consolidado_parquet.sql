@@ -1,0 +1,3 @@
+-- Referencia SQL de la consolidación.
+-- Uso recomendado: python scripts/build_subte_consolidado_parquet.py
+-- (maneja encoding, archivos problemáticos y exportación por partes).
